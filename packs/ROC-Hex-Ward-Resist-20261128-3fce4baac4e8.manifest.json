@@ -1,0 +1,21 @@
+{
+  "file": "ROC-Hex-Ward-Resist-20261128-3fce4baac4e8.zip",
+  "sha256": "3fce4baac4e8c8a42bfd81363714fb43de48b2bf98a6b234a61a2a2b2a0564ff",
+  "sha1": "87050a3c15baf67f6dfbf95b29275795ad626b3c",
+  "scope": "Approved Hex Ward rune for Resist feedback",
+  "added": [
+    "assets/roc_hud/font/combat_text_high.json",
+    "assets/roc_hud/font/combat_text_high_upper.json",
+    "assets/roc_hud/font/combat_text_near.json",
+    "assets/roc_hud/font/combat_text_raised.json",
+    "assets/roc_hud/font/combat_text_raised_upper.json",
+    "assets/roc_hud/font/combat_text_upper.json",
+    "assets/roc_hud/font/combat_timer_text_high.json",
+    "assets/roc_hud/font/combat_timer_text_high_upper.json",
+    "assets/roc_hud/font/combat_timer_text_near.json",
+    "assets/roc_hud/font/combat_timer_text_raised.json",
+    "assets/roc_hud/font/combat_timer_text_raised_upper.json",
+    "assets/roc_hud/font/combat_timer_text_upper.json",
+    "assets/roc_hud/textures/font/combat_feedback_icons.png"
+  ]
+}
