@@ -1,0 +1,21 @@
+{
+  "file": "ROC-Verdant-Rest-HUD-20261129-ea76dbeab113.zip",
+  "sha256": "ea76dbeab113b03afa3320c7a10a211f259b4c44de130a03fbab35b6453ef6b2",
+  "sha1": "15e8f6decc411be9325eadc23fdea9defb983cbc",
+  "scope": "Verdant Rest perk icon in the combat HUD",
+  "added": [
+    "assets/roc_hud/font/combat_text_high.json",
+    "assets/roc_hud/font/combat_text_high_upper.json",
+    "assets/roc_hud/font/combat_text_near.json",
+    "assets/roc_hud/font/combat_text_raised.json",
+    "assets/roc_hud/font/combat_text_raised_upper.json",
+    "assets/roc_hud/font/combat_text_upper.json",
+    "assets/roc_hud/font/combat_timer_text_high.json",
+    "assets/roc_hud/font/combat_timer_text_high_upper.json",
+    "assets/roc_hud/font/combat_timer_text_near.json",
+    "assets/roc_hud/font/combat_timer_text_raised.json",
+    "assets/roc_hud/font/combat_timer_text_raised_upper.json",
+    "assets/roc_hud/font/combat_timer_text_upper.json",
+    "assets/roc_hud/textures/font/combat_feedback_icons.png"
+  ]
+}
