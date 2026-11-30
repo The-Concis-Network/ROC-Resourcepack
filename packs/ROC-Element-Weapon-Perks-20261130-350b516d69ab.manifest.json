@@ -1,0 +1,32 @@
+{
+  "file": "ROC-Element-Weapon-Perks-20261130-350b516d69ab.zip",
+  "sha256": "350b516d69abb2080c497a53193e4c6ac55dc0c95efe78e08bf08dcfd8d4c9e1",
+  "sha1": "50403e6db6a5c4d015897d70487e217f5086f56c",
+  "scope": "element weapon perk icons and menu models",
+  "added": [
+    "assets/concisitems/font/armory_elemental_weapon_perks_48.json",
+    "assets/concisitems/font/armory_elemental_weapon_perks_62.json",
+    "assets/concisitems/items/gui/skill_unlocks/dawnmark.json",
+    "assets/concisitems/items/gui/skill_unlocks/fadeout.json",
+    "assets/concisitems/items/gui/skill_unlocks/rimebreak.json",
+    "assets/concisitems/models/gui/skill_unlocks/dawnmark.json",
+    "assets/concisitems/models/gui/skill_unlocks/fadeout.json",
+    "assets/concisitems/models/gui/skill_unlocks/rimebreak.json",
+    "assets/concisitems/textures/gui/armory_elemental_weapon_perks/perks.png",
+    "assets/concisitems/textures/gui/skill_unlocks/dawnmark.png",
+    "assets/concisitems/textures/gui/skill_unlocks/fadeout.png",
+    "assets/concisitems/textures/gui/skill_unlocks/rimebreak.png",
+    "assets/ultimaterealms/items/catalogue/fit/header/concisitems/gui/skill_unlocks/dawnmark.json",
+    "assets/ultimaterealms/items/catalogue/fit/header/concisitems/gui/skill_unlocks/fadeout.json",
+    "assets/ultimaterealms/items/catalogue/fit/header/concisitems/gui/skill_unlocks/rimebreak.json",
+    "assets/ultimaterealms/items/catalogue/fit/list/concisitems/gui/skill_unlocks/dawnmark.json",
+    "assets/ultimaterealms/items/catalogue/fit/list/concisitems/gui/skill_unlocks/fadeout.json",
+    "assets/ultimaterealms/items/catalogue/fit/list/concisitems/gui/skill_unlocks/rimebreak.json",
+    "assets/ultimaterealms/models/item/catalogue/fit/header/concisitems/gui/skill_unlocks/dawnmark.json",
+    "assets/ultimaterealms/models/item/catalogue/fit/header/concisitems/gui/skill_unlocks/fadeout.json",
+    "assets/ultimaterealms/models/item/catalogue/fit/header/concisitems/gui/skill_unlocks/rimebreak.json",
+    "assets/ultimaterealms/models/item/catalogue/fit/list/concisitems/gui/skill_unlocks/dawnmark.json",
+    "assets/ultimaterealms/models/item/catalogue/fit/list/concisitems/gui/skill_unlocks/fadeout.json",
+    "assets/ultimaterealms/models/item/catalogue/fit/list/concisitems/gui/skill_unlocks/rimebreak.json"
+  ]
+}
