@@ -1,0 +1,22 @@
+{
+  "file": "ROC-Ammunition-HUD-20261130-7e1f2a997218.zip",
+  "base_sha256": "11ee601e8c1199b699c5ab3fa8e970d6c5a9d0566c29d44ab89b84626b478ebb",
+  "sha256": "7e1f2a997218a61c23892d839f2d7d29ce7e09da720e25bfb40dba00bbdf0db3",
+  "sha1": "1473c842c4c731affa570a772487a30feb0cfcd2",
+  "changed": [
+    "assets/roc_hud/font/combat_text_high.json",
+    "assets/roc_hud/font/combat_text_high_upper.json",
+    "assets/roc_hud/font/combat_text_near.json",
+    "assets/roc_hud/font/combat_text_raised.json",
+    "assets/roc_hud/font/combat_text_raised_upper.json",
+    "assets/roc_hud/font/combat_text_upper.json",
+    "assets/roc_hud/font/combat_timer_text_high.json",
+    "assets/roc_hud/font/combat_timer_text_high_upper.json",
+    "assets/roc_hud/font/combat_timer_text_near.json",
+    "assets/roc_hud/font/combat_timer_text_raised.json",
+    "assets/roc_hud/font/combat_timer_text_raised_upper.json",
+    "assets/roc_hud/font/combat_timer_text_upper.json",
+    "assets/roc_hud/textures/font/combat_feedback_icons.png"
+  ],
+  "scope": "Vanilla ammunition icon, element glyph and matching HUD"
+}
