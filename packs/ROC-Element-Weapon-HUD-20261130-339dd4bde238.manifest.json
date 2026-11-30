@@ -1,0 +1,21 @@
+{
+  "file": "ROC-Element-Weapon-HUD-20261130-339dd4bde238.zip",
+  "sha256": "339dd4bde2382ccb6e8dd9e1b2880368fafba6eaf4163c8f7245f6f30f23ec45",
+  "sha1": "de54f9c4107991097cae1bea11c73dbe49461166",
+  "scope": "element weapon HUD icons and Radiant Mend resize",
+  "added": [
+    "assets/roc_hud/font/combat_text_high.json",
+    "assets/roc_hud/font/combat_text_high_upper.json",
+    "assets/roc_hud/font/combat_text_near.json",
+    "assets/roc_hud/font/combat_text_raised.json",
+    "assets/roc_hud/font/combat_text_raised_upper.json",
+    "assets/roc_hud/font/combat_text_upper.json",
+    "assets/roc_hud/font/combat_timer_text_high.json",
+    "assets/roc_hud/font/combat_timer_text_high_upper.json",
+    "assets/roc_hud/font/combat_timer_text_near.json",
+    "assets/roc_hud/font/combat_timer_text_raised.json",
+    "assets/roc_hud/font/combat_timer_text_raised_upper.json",
+    "assets/roc_hud/font/combat_timer_text_upper.json",
+    "assets/roc_hud/textures/font/combat_feedback_icons.png"
+  ]
+}
