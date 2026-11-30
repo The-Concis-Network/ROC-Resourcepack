@@ -1,0 +1,21 @@
+{
+  "file": "ROC-Stoneguard-Thornlink-Refraction-HUD-20261130-11ee601e8c11.zip",
+  "sha256": "11ee601e8c1199b699c5ab3fa8e970d6c5a9d0566c29d44ab89b84626b478ebb",
+  "sha1": "64c9485c8a6236188543dc1b6b620c7f967299eb",
+  "scope": "Stoneguard, Thornlink and Refraction",
+  "added": [
+    "assets/roc_hud/font/combat_text_high.json",
+    "assets/roc_hud/font/combat_text_high_upper.json",
+    "assets/roc_hud/font/combat_text_near.json",
+    "assets/roc_hud/font/combat_text_raised.json",
+    "assets/roc_hud/font/combat_text_raised_upper.json",
+    "assets/roc_hud/font/combat_text_upper.json",
+    "assets/roc_hud/font/combat_timer_text_high.json",
+    "assets/roc_hud/font/combat_timer_text_high_upper.json",
+    "assets/roc_hud/font/combat_timer_text_near.json",
+    "assets/roc_hud/font/combat_timer_text_raised.json",
+    "assets/roc_hud/font/combat_timer_text_raised_upper.json",
+    "assets/roc_hud/font/combat_timer_text_upper.json",
+    "assets/roc_hud/textures/font/combat_feedback_icons.png"
+  ]
+}

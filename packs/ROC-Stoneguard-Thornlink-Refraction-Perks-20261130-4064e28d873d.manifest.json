@@ -1,0 +1,32 @@
+{
+  "file": "ROC-Stoneguard-Thornlink-Refraction-Perks-20261130-4064e28d873d.zip",
+  "sha256": "4064e28d873decb8750b74f5f815f4d8638dfc82f22b3ac2f2d0d888cfb12469",
+  "sha1": "dbfc629cb7ed8845b603c182c87d2f3355f59658",
+  "scope": "Stoneguard, Thornlink and Refraction",
+  "added": [
+    "assets/concisitems/font/armory_elemental_weapon_followup_48.json",
+    "assets/concisitems/font/armory_elemental_weapon_followup_62.json",
+    "assets/concisitems/items/gui/skill_unlocks/refraction.json",
+    "assets/concisitems/items/gui/skill_unlocks/stoneguard.json",
+    "assets/concisitems/items/gui/skill_unlocks/thornlink.json",
+    "assets/concisitems/models/gui/skill_unlocks/refraction.json",
+    "assets/concisitems/models/gui/skill_unlocks/stoneguard.json",
+    "assets/concisitems/models/gui/skill_unlocks/thornlink.json",
+    "assets/concisitems/textures/gui/armory_elemental_weapon_followup/perks.png",
+    "assets/concisitems/textures/gui/skill_unlocks/refraction.png",
+    "assets/concisitems/textures/gui/skill_unlocks/stoneguard.png",
+    "assets/concisitems/textures/gui/skill_unlocks/thornlink.png",
+    "assets/ultimaterealms/items/catalogue/fit/header/concisitems/gui/skill_unlocks/refraction.json",
+    "assets/ultimaterealms/items/catalogue/fit/header/concisitems/gui/skill_unlocks/stoneguard.json",
+    "assets/ultimaterealms/items/catalogue/fit/header/concisitems/gui/skill_unlocks/thornlink.json",
+    "assets/ultimaterealms/items/catalogue/fit/list/concisitems/gui/skill_unlocks/refraction.json",
+    "assets/ultimaterealms/items/catalogue/fit/list/concisitems/gui/skill_unlocks/stoneguard.json",
+    "assets/ultimaterealms/items/catalogue/fit/list/concisitems/gui/skill_unlocks/thornlink.json",
+    "assets/ultimaterealms/models/item/catalogue/fit/header/concisitems/gui/skill_unlocks/refraction.json",
+    "assets/ultimaterealms/models/item/catalogue/fit/header/concisitems/gui/skill_unlocks/stoneguard.json",
+    "assets/ultimaterealms/models/item/catalogue/fit/header/concisitems/gui/skill_unlocks/thornlink.json",
+    "assets/ultimaterealms/models/item/catalogue/fit/list/concisitems/gui/skill_unlocks/refraction.json",
+    "assets/ultimaterealms/models/item/catalogue/fit/list/concisitems/gui/skill_unlocks/stoneguard.json",
+    "assets/ultimaterealms/models/item/catalogue/fit/list/concisitems/gui/skill_unlocks/thornlink.json"
+  ]
+}
